@@ -1,0 +1,3 @@
+model,roc_auc,average_precision,threshold,precision,recall,flagged_share,top_decile_late_share
+Logistic regression,0.6246,0.3243,0.2212,0.3067,0.6157,0.4765,0.3748
+Gradient boosting,0.6368,0.3402,0.214,0.3124,0.6209,0.4718,0.399

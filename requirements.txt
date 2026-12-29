@@ -1,0 +1,8 @@
+pyspark>=4.0
+pandas>=2.2,<3
+pyarrow>=18
+scikit-learn>=1.9
+matplotlib>=3.9
+seaborn>=0.13
+requests>=2.32
+jupyter>=1.1

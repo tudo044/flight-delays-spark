@@ -1,0 +1,6 @@
+.venv
+data
+spark-warehouse/
+.ipynb_checkpoints/
+__pycache__/
+EXPLICATII_RO.md
